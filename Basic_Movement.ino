@@ -7,10 +7,10 @@
 const int SPEED = 200;
 
 // travel direction in degrees: 0 = front, + = right, - = left
-float FWD_ANGLE  = -8.0;
-float BACK_ANGLE = 180.0;
+float FWD_ANGLE  = 15.0;
+float BACK_ANGLE = 195.0;
 
-float KP = 3.5;
+float KP = 3.3;
 float KD = 0.15;
 const int MAX_TURN = 80;
 const int TURN_SIGN = 1;   // -1 if it turns away from heading
